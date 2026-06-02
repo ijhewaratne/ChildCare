@@ -1,0 +1,150 @@
+{
+  "version": 1,
+  "description": "Rule-based grammar templates for caption generation. Patterns are matched in order (most specific first). {0}, {1} etc. are replaced with symbol labels.",
+  "rules": [
+    {
+      "name": "want_food",
+      "pattern": ["category:actions", "category:food_drink"],
+      "templates": {
+        "en": "{1} please.",
+        "si": "{1} ඕනේ.",
+        "ta": "{1} வேண்டும்."
+      }
+    },
+    {
+      "name": "want_action",
+      "pattern": ["category:actions", "category:actions"],
+      "templates": {
+        "en": "I want to {1}.",
+        "si": "මට {1} ඕනේ.",
+        "ta": "எனக்கு {1} வேண்டும்."
+      }
+    },
+    {
+      "name": "want_place",
+      "pattern": ["category:actions", "category:places_social"],
+      "templates": {
+        "en": "I want to go to {1}.",
+        "si": "මට {1} යන්න ඕනේ.",
+        "ta": "எனக்கு {1} செல்ல வேண்டும்."
+      }
+    },
+    {
+      "name": "want_person",
+      "pattern": ["category:actions", "category:people"],
+      "templates": {
+        "en": "I want {1}.",
+        "si": "මට {1} ඕනේ.",
+        "ta": "எனக்கு {1} வேண்டும்."
+      }
+    },
+    {
+      "name": "feelings_statement",
+      "pattern": ["category:actions", "category:feelings_body"],
+      "templates": {
+        "en": "I feel {1}.",
+        "si": "මට {1} හැගෙනවා.",
+        "ta": "எனக்கு {1} ஆக இருக்கிறது."
+      }
+    },
+    {
+      "name": "feelings_body",
+      "pattern": ["category:feelings_body", "category:feelings_body"],
+      "templates": {
+        "en": "My {0} {1}.",
+        "si": "මගේ {0} {1}.",
+        "ta": "என் {0} {1}."
+      }
+    },
+    {
+      "name": "first_then_food",
+      "pattern": ["category:actions", "category:food_drink", "category:actions", "category:food_drink"],
+      "templates": {
+        "en": "First {1}. Then {3}.",
+        "si": "පළමු {1}. පසුව {3}.",
+        "ta": "முதலில் {1}. பிறகு {3}."
+      }
+    },
+    {
+      "name": "first_then_action",
+      "pattern": ["category:actions", "category:actions", "category:actions", "category:actions"],
+      "templates": {
+        "en": "First {1}. Then {3}.",
+        "si": "පළමු {1}. පසුව {3}.",
+        "ta": "முதலில் {1}. பிறகு {3}."
+      }
+    },
+    {
+      "name": "first_then_mixed",
+      "pattern": ["category:actions", "category:actions", "category:actions", "category:food_drink"],
+      "templates": {
+        "en": "First {1}. Then {3}.",
+        "si": "පළමු {1}. පසුව {3}.",
+        "ta": "முதலில் {1}. பிறகு {3}."
+      }
+    },
+    {
+      "name": "first_then_place",
+      "pattern": ["category:actions", "category:places_social", "category:actions", "category:places_social"],
+      "templates": {
+        "en": "First {1}. Then {3}.",
+        "si": "පළමු {1}. පසුව {3}.",
+        "ta": "முதலில் {1}. பிறகு {3}."
+      }
+    },
+    {
+      "name": "emergency_help",
+      "pattern": ["category:emergency"],
+      "templates": {
+        "en": "{0}!",
+        "si": "{0}!",
+        "ta": "{0}!"
+      }
+    },
+    {
+      "name": "descriptor_statement",
+      "pattern": ["category:descriptors", "category:food_drink"],
+      "templates": {
+        "en": "{0} {1}.",
+        "si": "{0} {1}.",
+        "ta": "{0} {1}."
+      }
+    },
+    {
+      "name": "people_greeting",
+      "pattern": ["category:people"],
+      "templates": {
+        "en": "{0}.",
+        "si": "{0}.",
+        "ta": "{0}."
+      }
+    },
+    {
+      "name": "simple_request",
+      "pattern": ["category:food_drink"],
+      "templates": {
+        "en": "{0}.",
+        "si": "{0}.",
+        "ta": "{0}."
+      }
+    },
+    {
+      "name": "two_foods",
+      "pattern": ["category:food_drink", "category:food_drink"],
+      "templates": {
+        "en": "{0} and {1}.",
+        "si": "{0} සහ {1}.",
+        "ta": "{0} மற்றும் {1}."
+      }
+    },
+    {
+      "name": "help_request",
+      "pattern": ["category:actions", "category:feelings_body"],
+      "templates": {
+        "en": "Help, I feel {1}.",
+        "si": "උදව්, මට {1} හැගෙනවා.",
+        "ta": "உதவி, எனக்கு {1} ஆக இருக்கிறது."
+      }
+    }
+  ]
+}

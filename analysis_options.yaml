@@ -1,0 +1,40 @@
+include: package:flutter_lints/flutter.yaml
+
+analyzer:
+  exclude:
+    - "**/*.g.dart"
+    - "**/*.freezed.dart"
+  errors:
+    avoid_print: warning
+    avoid_web_libraries_in_flutter: error
+    missing_required_param: error
+    missing_return: error
+    invalid_assignment: warning
+    invalid_null_aware_operator: warning
+
+linter:
+  rules:
+    # Accessibility
+    avoid_redundant_argument_values: true
+    # Code quality
+    prefer_single_quotes: true
+    prefer_const_constructors: true
+    prefer_const_declarations: true
+    prefer_final_locals: true
+    prefer_final_in_for_each: true
+    # Documentation
+    public_member_api_docs: false # Too noisy for this codebase
+    # Style
+    avoid_unused_constructor_parameters: true
+    camel_case_types: true
+    file_names: true
+    library_names: false
+    non_constant_identifier_names: true
+    package_names: true
+    prefer_mixin: false
+    # Testing
+    test_types_in_equals: true
+    throw_in_finally: true
+    # Performance
+    avoid_slow_async_io: true
+    avoid_type_to_string: true

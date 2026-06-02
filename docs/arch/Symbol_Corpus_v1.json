@@ -1,0 +1,2070 @@
+{
+  "corpus_metadata": {
+    "version": "1.0.0",
+    "total_symbols": 200,
+    "languages": [
+      "en",
+      "si",
+      "ta"
+    ],
+    "source": "ARASAAC pictographic symbols (CC BY-NC-SA)",
+    "license_note": "Symbols are ARASAAC property (http://arasaac.org) used under Creative Commons BY-NC-SA. Labels are original work.",
+    "cultural_context": "Designed for Sri Lankan non-verbal autistic children. Uses natural spoken Sinhala/Tamil. Avoids Western-centric concepts.",
+    "sizing_note": "200 PNG symbols at ~30KB each = ~6MB. Well within <100MB app constraint.",
+    "audio_format": "AAC codec, mono, 22.05kHz, 64kbps. File: {symbol_id}_{lang}.m4a"
+  },
+  "categories": {
+    "food_drink": {
+      "label_en": "Food & Drink",
+      "label_si": "කෑම සහ බොන්න",
+      "label_ta": "உணவு மற்றும் பானம்",
+      "color": "#4CAF50",
+      "symbol_count": 40
+    },
+    "actions": {
+      "label_en": "Actions",
+      "label_si": "කරන දේවල්",
+      "label_ta": "செயல்கள்",
+      "color": "#FF9800",
+      "symbol_count": 40
+    },
+    "people": {
+      "label_en": "People",
+      "label_si": "මිනිස්සු",
+      "label_ta": "மக்கள்",
+      "color": "#2196F3",
+      "symbol_count": 25
+    },
+    "places_social": {
+      "label_en": "Places & Social",
+      "label_si": "ස්ථාන සහ සමාජ",
+      "label_ta": "இடங்கள் மற்றும் சமூகம்",
+      "color": "#9C27B0",
+      "symbol_count": 25
+    },
+    "feelings_body": {
+      "label_en": "Feelings & Body",
+      "label_si": "හැඟීම් සහ ශරීරය",
+      "label_ta": "உணர்வுகள் மற்றும் உடல்",
+      "color": "#FFC107",
+      "symbol_count": 30
+    },
+    "descriptors": {
+      "label_en": "Descriptors",
+      "label_si": "විස්තර",
+      "label_ta": "விளக்கங்கள்",
+      "color": "#9E9E9E",
+      "symbol_count": 20
+    },
+    "emergency": {
+      "label_en": "Emergency",
+      "label_si": "අත්‍යවශ්‍ය",
+      "label_ta": "அவசரம்",
+      "color": "#F44336",
+      "symbol_count": 20,
+      "color_note": "ONLY category permitted to use red. Red triggers anxiety in non-emergency contexts."
+    }
+  },
+  "symbols": [
+    {
+      "id": "F001",
+      "label_en": "water",
+      "label_si": "වතුර",
+      "label_ta": "தண்ணீர்",
+      "category": "food_drink",
+      "arasaac_keyword": "water",
+      "priority_rank": 1,
+      "grid_page": 1
+    },
+    {
+      "id": "F002",
+      "label_en": "rice",
+      "label_si": "බත්",
+      "label_ta": "சாதம்",
+      "category": "food_drink",
+      "arasaac_keyword": "rice",
+      "priority_rank": 2,
+      "grid_page": 1
+    },
+    {
+      "id": "F003",
+      "label_en": "curry",
+      "label_si": "කරි",
+      "label_ta": "கறி",
+      "category": "food_drink",
+      "arasaac_keyword": "curry",
+      "priority_rank": 3,
+      "grid_page": 1
+    },
+    {
+      "id": "F004",
+      "label_en": "milk",
+      "label_si": "කිරි",
+      "label_ta": "பால்",
+      "category": "food_drink",
+      "arasaac_keyword": "milk",
+      "priority_rank": 4,
+      "grid_page": 1
+    },
+    {
+      "id": "F005",
+      "label_en": "hopper",
+      "label_si": "ආප්ප",
+      "label_ta": "ஆப்பம்",
+      "category": "food_drink",
+      "arasaac_keyword": "crumpet",
+      "priority_rank": 5,
+      "grid_page": 1
+    },
+    {
+      "id": "F006",
+      "label_en": "string hoppers",
+      "label_si": "ඉඳිආප්ප",
+      "label_ta": "இடியாப்பம்",
+      "category": "food_drink",
+      "arasaac_keyword": "noodles",
+      "priority_rank": 6,
+      "grid_page": 1
+    },
+    {
+      "id": "F007",
+      "label_en": "roti",
+      "label_si": "රොටි",
+      "label_ta": "ரொட்டி",
+      "category": "food_drink",
+      "arasaac_keyword": "bread",
+      "priority_rank": 7,
+      "grid_page": 1
+    },
+    {
+      "id": "F008",
+      "label_en": "dhal",
+      "label_si": "පරිප්පු",
+      "label_ta": "பருப்பு",
+      "category": "food_drink",
+      "arasaac_keyword": "lentils",
+      "priority_rank": 8,
+      "grid_page": 1
+    },
+    {
+      "id": "F009",
+      "label_en": "sambol",
+      "label_si": "සම්බෝල",
+      "label_ta": "சம்பல்",
+      "category": "food_drink",
+      "arasaac_keyword": "salad",
+      "priority_rank": 9,
+      "grid_page": 1
+    },
+    {
+      "id": "F010",
+      "label_en": "banana",
+      "label_si": "කෙසෙල්",
+      "label_ta": "வாழைப்பழம்",
+      "category": "food_drink",
+      "arasaac_keyword": "banana",
+      "priority_rank": 10,
+      "grid_page": 1
+    },
+    {
+      "id": "F011",
+      "label_en": "mango",
+      "label_si": "අම්බුල්",
+      "label_ta": "மாம்பழம்",
+      "category": "food_drink",
+      "arasaac_keyword": "mango",
+      "priority_rank": 11,
+      "grid_page": 1
+    },
+    {
+      "id": "F012",
+      "label_en": "papaw",
+      "label_si": "ගස්ලබු",
+      "label_ta": "பப்பாளி",
+      "category": "food_drink",
+      "arasaac_keyword": "papaya",
+      "priority_rank": 12,
+      "grid_page": 1
+    },
+    {
+      "id": "F013",
+      "label_en": "jackfruit",
+      "label_si": "කොස්",
+      "label_ta": "பலாப்பழம்",
+      "category": "food_drink",
+      "arasaac_keyword": "jackfruit",
+      "priority_rank": 13,
+      "grid_page": 2
+    },
+    {
+      "id": "F014",
+      "label_en": "bread",
+      "label_si": "බන්",
+      "label_ta": "ரொட்டி",
+      "category": "food_drink",
+      "arasaac_keyword": "bread",
+      "priority_rank": 14,
+      "grid_page": 2
+    },
+    {
+      "id": "F015",
+      "label_en": "biscuit",
+      "label_si": "බිස්කට්",
+      "label_ta": "பிஸ்கட்",
+      "category": "food_drink",
+      "arasaac_keyword": "biscuit",
+      "priority_rank": 15,
+      "grid_page": 2
+    },
+    {
+      "id": "F016",
+      "label_en": "egg",
+      "label_si": "බිත්තරය",
+      "label_ta": "முட்டை",
+      "category": "food_drink",
+      "arasaac_keyword": "egg",
+      "priority_rank": 16,
+      "grid_page": 2
+    },
+    {
+      "id": "F017",
+      "label_en": "fish",
+      "label_si": "මාළු",
+      "label_ta": "மீன்",
+      "category": "food_drink",
+      "arasaac_keyword": "fish",
+      "priority_rank": 17,
+      "grid_page": 2
+    },
+    {
+      "id": "F018",
+      "label_en": "chicken",
+      "label_si": "කුකුළු මස්",
+      "label_ta": "கோழி",
+      "category": "food_drink",
+      "arasaac_keyword": "chicken",
+      "priority_rank": 18,
+      "grid_page": 2
+    },
+    {
+      "id": "F019",
+      "label_en": "tea",
+      "label_si": "තේ",
+      "label_ta": "தேநீர்",
+      "category": "food_drink",
+      "arasaac_keyword": "tea",
+      "priority_rank": 19,
+      "grid_page": 2
+    },
+    {
+      "id": "F020",
+      "label_en": "juice",
+      "label_si": "ජූස්",
+      "label_ta": "சாறு",
+      "category": "food_drink",
+      "arasaac_keyword": "juice",
+      "priority_rank": 20,
+      "grid_page": 2
+    },
+    {
+      "id": "F021",
+      "label_en": "hungry",
+      "label_si": "බඩගිනි",
+      "label_ta": "பசி",
+      "category": "food_drink",
+      "arasaac_keyword": "hungry",
+      "priority_rank": 21,
+      "grid_page": 2
+    },
+    {
+      "id": "F022",
+      "label_en": "thirsty",
+      "label_si": "බොරැව",
+      "label_ta": "தாகம்",
+      "category": "food_drink",
+      "arasaac_keyword": "thirsty",
+      "priority_rank": 22,
+      "grid_page": 2
+    },
+    {
+      "id": "F023",
+      "label_en": "eat",
+      "label_si": "කන්න",
+      "label_ta": "சாப்பிடு",
+      "category": "food_drink",
+      "arasaac_keyword": "eat",
+      "priority_rank": 23,
+      "grid_page": 2
+    },
+    {
+      "id": "F024",
+      "label_en": "drink",
+      "label_si": "බොන්න",
+      "label_ta": "குடி",
+      "category": "food_drink",
+      "arasaac_keyword": "drink",
+      "priority_rank": 24,
+      "grid_page": 2
+    },
+    {
+      "id": "F025",
+      "label_en": "more",
+      "label_si": "තව",
+      "label_ta": "மேலும்",
+      "category": "food_drink",
+      "arasaac_keyword": "more",
+      "priority_rank": 25,
+      "grid_page": 3
+    },
+    {
+      "id": "F026",
+      "label_en": "finished",
+      "label_si": "ඉවරයි",
+      "label_ta": "முடிந்தது",
+      "category": "food_drink",
+      "arasaac_keyword": "finished",
+      "priority_rank": 26,
+      "grid_page": 3
+    },
+    {
+      "id": "F027",
+      "label_en": "hot",
+      "label_si": "උණුසුම්",
+      "label_ta": "சூடான",
+      "category": "food_drink",
+      "arasaac_keyword": "hot",
+      "priority_rank": 27,
+      "grid_page": 3
+    },
+    {
+      "id": "F028",
+      "label_en": "cold",
+      "label_si": "සීතල",
+      "label_ta": "குளிர்ந்த",
+      "category": "food_drink",
+      "arasaac_keyword": "cold",
+      "priority_rank": 28,
+      "grid_page": 3
+    },
+    {
+      "id": "F029",
+      "label_en": "sweet",
+      "label_si": "මිහිරි",
+      "label_ta": "இனிப்பு",
+      "category": "food_drink",
+      "arasaac_keyword": "sweet",
+      "priority_rank": 29,
+      "grid_page": 3
+    },
+    {
+      "id": "F030",
+      "label_en": "salty",
+      "label_si": "ලුණු",
+      "label_ta": "உப்பு",
+      "category": "food_drink",
+      "arasaac_keyword": "salty",
+      "priority_rank": 30,
+      "grid_page": 3
+    },
+    {
+      "id": "F031",
+      "label_en": "spicy",
+      "label_si": "ඇඹරුණු",
+      "label_ta": "காரமான",
+      "category": "food_drink",
+      "arasaac_keyword": "spicy",
+      "priority_rank": 31,
+      "grid_page": 3
+    },
+    {
+      "id": "F032",
+      "label_en": "porridge",
+      "label_si": "කැඳ",
+      "label_ta": "கஞ்சி",
+      "category": "food_drink",
+      "arasaac_keyword": "porridge",
+      "priority_rank": 32,
+      "grid_page": 3
+    },
+    {
+      "id": "F033",
+      "label_en": "coconut",
+      "label_si": "පොල්",
+      "label_ta": "தேங்காய்",
+      "category": "food_drink",
+      "arasaac_keyword": "coconut",
+      "priority_rank": 33,
+      "grid_page": 3
+    },
+    {
+      "id": "F034",
+      "label_en": "snack",
+      "label_si": "කෑමක්",
+      "label_ta": "சிற்றுண்டி",
+      "category": "food_drink",
+      "arasaac_keyword": "snack",
+      "priority_rank": 34,
+      "grid_page": 3
+    },
+    {
+      "id": "F035",
+      "label_en": "plate",
+      "label_si": "පිඟාන",
+      "label_ta": "தட்டு",
+      "category": "food_drink",
+      "arasaac_keyword": "plate",
+      "priority_rank": 35,
+      "grid_page": 3
+    },
+    {
+      "id": "F036",
+      "label_en": "cup",
+      "label_si": "කෝප්පය",
+      "label_ta": "கோப்பை",
+      "category": "food_drink",
+      "arasaac_keyword": "cup",
+      "priority_rank": 36,
+      "grid_page": 3
+    },
+    {
+      "id": "F037",
+      "label_en": "spoon",
+      "label_si": "හැඳි",
+      "label_ta": "கரண்டி",
+      "category": "food_drink",
+      "arasaac_keyword": "spoon",
+      "priority_rank": 37,
+      "grid_page": 4
+    },
+    {
+      "id": "F038",
+      "label_en": "wash hands",
+      "label_si": "අත් සෝදන්න",
+      "label_ta": "கை கழுவு",
+      "category": "food_drink",
+      "arasaac_keyword": "wash hands",
+      "priority_rank": 38,
+      "grid_page": 4
+    },
+    {
+      "id": "F039",
+      "label_en": "no thanks",
+      "label_si": "එපා",
+      "label_ta": "வேண்டாம்",
+      "category": "food_drink",
+      "arasaac_keyword": "refuse",
+      "priority_rank": 39,
+      "grid_page": 4
+    },
+    {
+      "id": "F040",
+      "label_en": "yummy",
+      "label_si": "රසයි",
+      "label_ta": "சுவையாக",
+      "category": "food_drink",
+      "arasaac_keyword": "yummy",
+      "priority_rank": 40,
+      "grid_page": 4
+    },
+    {
+      "id": "A041",
+      "label_en": "want",
+      "label_si": "ඕනේ",
+      "label_ta": "வேண்டும்",
+      "category": "actions",
+      "arasaac_keyword": "want",
+      "priority_rank": 41,
+      "grid_page": 1
+    },
+    {
+      "id": "A042",
+      "label_en": "help",
+      "label_si": "උදව්",
+      "label_ta": "உதவி",
+      "category": "actions",
+      "arasaac_keyword": "help",
+      "priority_rank": 42,
+      "grid_page": 1
+    },
+    {
+      "id": "A043",
+      "label_en": "go",
+      "label_si": "යමු",
+      "label_ta": "போகலாம்",
+      "category": "actions",
+      "arasaac_keyword": "go",
+      "priority_rank": 43,
+      "grid_page": 1
+    },
+    {
+      "id": "A044",
+      "label_en": "come",
+      "label_si": "එන්න",
+      "label_ta": "வா",
+      "category": "actions",
+      "arasaac_keyword": "come",
+      "priority_rank": 44,
+      "grid_page": 1
+    },
+    {
+      "id": "A045",
+      "label_en": "look",
+      "label_si": "බලන්න",
+      "label_ta": "பார்",
+      "category": "actions",
+      "arasaac_keyword": "look",
+      "priority_rank": 45,
+      "grid_page": 1
+    },
+    {
+      "id": "A046",
+      "label_en": "listen",
+      "label_si": "ඇහුම්කන් දෙන්න",
+      "label_ta": "கேள்",
+      "category": "actions",
+      "arasaac_keyword": "listen",
+      "priority_rank": 46,
+      "grid_page": 1
+    },
+    {
+      "id": "A047",
+      "label_en": "give",
+      "label_si": "දෙන්න",
+      "label_ta": "கொடு",
+      "category": "actions",
+      "arasaac_keyword": "give",
+      "priority_rank": 47,
+      "grid_page": 1
+    },
+    {
+      "id": "A048",
+      "label_en": "take",
+      "label_si": "ගන්න",
+      "label_ta": "எடு",
+      "category": "actions",
+      "arasaac_keyword": "take",
+      "priority_rank": 48,
+      "grid_page": 1
+    },
+    {
+      "id": "A049",
+      "label_en": "open",
+      "label_si": "අරින්න",
+      "label_ta": "திற",
+      "category": "actions",
+      "arasaac_keyword": "open",
+      "priority_rank": 49,
+      "grid_page": 1
+    },
+    {
+      "id": "A050",
+      "label_en": "close",
+      "label_si": "වසන්න",
+      "label_ta": "மூடு",
+      "category": "actions",
+      "arasaac_keyword": "close",
+      "priority_rank": 50,
+      "grid_page": 1
+    },
+    {
+      "id": "A051",
+      "label_en": "put on",
+      "label_si": "දාගන්න",
+      "label_ta": "அணி",
+      "category": "actions",
+      "arasaac_keyword": "dress",
+      "priority_rank": 51,
+      "grid_page": 1
+    },
+    {
+      "id": "A052",
+      "label_en": "take off",
+      "label_si": "ඉවත් කරන්න",
+      "label_ta": "கழற்று",
+      "category": "actions",
+      "arasaac_keyword": "undress",
+      "priority_rank": 52,
+      "grid_page": 1
+    },
+    {
+      "id": "A053",
+      "label_en": "wash",
+      "label_si": "සෝදන්න",
+      "label_ta": "கழுவு",
+      "category": "actions",
+      "arasaac_keyword": "wash",
+      "priority_rank": 53,
+      "grid_page": 2
+    },
+    {
+      "id": "A054",
+      "label_en": "brush teeth",
+      "label_si": "දත් මදින්න",
+      "label_ta": "பல் தேய்க்கவும்",
+      "category": "actions",
+      "arasaac_keyword": "brush teeth",
+      "priority_rank": 54,
+      "grid_page": 2
+    },
+    {
+      "id": "A055",
+      "label_en": "bath",
+      "label_si": "නාන්න",
+      "label_ta": "குளி",
+      "category": "actions",
+      "arasaac_keyword": "shower",
+      "priority_rank": 55,
+      "grid_page": 2
+    },
+    {
+      "id": "A056",
+      "label_en": "sleep",
+      "label_si": "නිදාගන්න",
+      "label_ta": "தூங்கு",
+      "category": "actions",
+      "arasaac_keyword": "sleep",
+      "priority_rank": 56,
+      "grid_page": 2
+    },
+    {
+      "id": "A057",
+      "label_en": "wake up",
+      "label_si": "අවදි වන්න",
+      "label_ta": "எழும்பு",
+      "category": "actions",
+      "arasaac_keyword": "wake up",
+      "priority_rank": 57,
+      "grid_page": 2
+    },
+    {
+      "id": "A058",
+      "label_en": "sit",
+      "label_si": "ඉඳගන්න",
+      "label_ta": "உட்கார்",
+      "category": "actions",
+      "arasaac_keyword": "sit",
+      "priority_rank": 58,
+      "grid_page": 2
+    },
+    {
+      "id": "A059",
+      "label_en": "stand",
+      "label_si": "නගින්න",
+      "label_ta": "எழுந்து நில்",
+      "category": "actions",
+      "arasaac_keyword": "stand up",
+      "priority_rank": 59,
+      "grid_page": 2
+    },
+    {
+      "id": "A060",
+      "label_en": "walk",
+      "label_si": "ඇවිදින්න",
+      "label_ta": "நட",
+      "category": "actions",
+      "arasaac_keyword": "walk",
+      "priority_rank": 60,
+      "grid_page": 2
+    },
+    {
+      "id": "A061",
+      "label_en": "run",
+      "label_si": "දුවන්න",
+      "label_ta": "ஓடு",
+      "category": "actions",
+      "arasaac_keyword": "run",
+      "priority_rank": 61,
+      "grid_page": 2
+    },
+    {
+      "id": "A062",
+      "label_en": "jump",
+      "label_si": "පැනීම",
+      "label_ta": "தாவு",
+      "category": "actions",
+      "arasaac_keyword": "jump",
+      "priority_rank": 62,
+      "grid_page": 2
+    },
+    {
+      "id": "A063",
+      "label_en": "play",
+      "label_si": "කෙළින්න",
+      "label_ta": "விளையாடு",
+      "category": "actions",
+      "arasaac_keyword": "play",
+      "priority_rank": 63,
+      "grid_page": 2
+    },
+    {
+      "id": "A064",
+      "label_en": "stop",
+      "label_si": "නවත්වන්න",
+      "label_ta": "நிறுத்து",
+      "category": "actions",
+      "arasaac_keyword": "stop",
+      "priority_rank": 64,
+      "grid_page": 2
+    },
+    {
+      "id": "A065",
+      "label_en": "wait",
+      "label_si": "ඉන්න",
+      "label_ta": "காத்திரு",
+      "category": "actions",
+      "arasaac_keyword": "wait",
+      "priority_rank": 65,
+      "grid_page": 3
+    },
+    {
+      "id": "A066",
+      "label_en": "turn",
+      "label_si": "පෙරළන්න",
+      "label_ta": "திருப்பு",
+      "category": "actions",
+      "arasaac_keyword": "turn",
+      "priority_rank": 66,
+      "grid_page": 3
+    },
+    {
+      "id": "A067",
+      "label_en": "push",
+      "label_si": "දමන්න",
+      "label_ta": "தள்ளு",
+      "category": "actions",
+      "arasaac_keyword": "push",
+      "priority_rank": 67,
+      "grid_page": 3
+    },
+    {
+      "id": "A068",
+      "label_en": "pull",
+      "label_si": "ඇදගන්න",
+      "label_ta": "இழு",
+      "category": "actions",
+      "arasaac_keyword": "pull",
+      "priority_rank": 68,
+      "grid_page": 3
+    },
+    {
+      "id": "A069",
+      "label_en": "throw",
+      "label_si": "වීසි කරන්න",
+      "label_ta": "எறி",
+      "category": "actions",
+      "arasaac_keyword": "throw",
+      "priority_rank": 69,
+      "grid_page": 3
+    },
+    {
+      "id": "A070",
+      "label_en": "catch",
+      "label_si": "පිළිගන්න",
+      "label_ta": "பிடி",
+      "category": "actions",
+      "arasaac_keyword": "catch",
+      "priority_rank": 70,
+      "grid_page": 3
+    },
+    {
+      "id": "A071",
+      "label_en": "hug",
+      "label_si": "අල්ලාගන්න",
+      "label_ta": "கட்டிப்பிடி",
+      "category": "actions",
+      "arasaac_keyword": "hug",
+      "priority_rank": 71,
+      "grid_page": 3
+    },
+    {
+      "id": "A072",
+      "label_en": "kiss",
+      "label_si": "සිපගන්න",
+      "label_ta": "முத்தமிடு",
+      "category": "actions",
+      "arasaac_keyword": "kiss",
+      "priority_rank": 72,
+      "grid_page": 3
+    },
+    {
+      "id": "A073",
+      "label_en": "clap",
+      "label_si": "අත්පොළසන් දෙන්න",
+      "label_ta": "கைதட்டு",
+      "category": "actions",
+      "arasaac_keyword": "clap",
+      "priority_rank": 73,
+      "grid_page": 3
+    },
+    {
+      "id": "A074",
+      "label_en": "dance",
+      "label_si": "නර්තනය",
+      "label_ta": "நடனமாடு",
+      "category": "actions",
+      "arasaac_keyword": "dance",
+      "priority_rank": 74,
+      "grid_page": 3
+    },
+    {
+      "id": "A075",
+      "label_en": "sing",
+      "label_si": "ගායනා කරන්න",
+      "label_ta": "பாடு",
+      "category": "actions",
+      "arasaac_keyword": "sing",
+      "priority_rank": 75,
+      "grid_page": 3
+    },
+    {
+      "id": "A076",
+      "label_en": "read",
+      "label_si": "කියවන්න",
+      "label_ta": "படி",
+      "category": "actions",
+      "arasaac_keyword": "read",
+      "priority_rank": 76,
+      "grid_page": 3
+    },
+    {
+      "id": "A077",
+      "label_en": "write",
+      "label_si": "ලිවීම",
+      "label_ta": "எழுது",
+      "category": "actions",
+      "arasaac_keyword": "write",
+      "priority_rank": 77,
+      "grid_page": 4
+    },
+    {
+      "id": "A078",
+      "label_en": "draw",
+      "label_si": "ඇඳීම",
+      "label_ta": "வரை",
+      "category": "actions",
+      "arasaac_keyword": "draw",
+      "priority_rank": 78,
+      "grid_page": 4
+    },
+    {
+      "id": "A079",
+      "label_en": "build",
+      "label_si": "ගොඩනඟන්න",
+      "label_ta": "கட்டு",
+      "category": "actions",
+      "arasaac_keyword": "build",
+      "priority_rank": 79,
+      "grid_page": 4
+    },
+    {
+      "id": "A080",
+      "label_en": "break",
+      "label_si": "බිඳීම",
+      "label_ta": "உடை",
+      "category": "actions",
+      "arasaac_keyword": "break",
+      "priority_rank": 80,
+      "grid_page": 4
+    },
+    {
+      "id": "P081",
+      "label_en": "amma",
+      "label_si": "අම්මා",
+      "label_ta": "அம்மா",
+      "category": "people",
+      "arasaac_keyword": "mother",
+      "priority_rank": 81,
+      "grid_page": 1
+    },
+    {
+      "id": "P082",
+      "label_en": "appa",
+      "label_si": "අප්පච්චි",
+      "label_ta": "அப்பா",
+      "category": "people",
+      "arasaac_keyword": "father",
+      "priority_rank": 82,
+      "grid_page": 1
+    },
+    {
+      "id": "P083",
+      "label_en": "akka",
+      "label_si": "අක්කා",
+      "label_ta": "அக்கா",
+      "category": "people",
+      "arasaac_keyword": "sister older",
+      "priority_rank": 83,
+      "grid_page": 1
+    },
+    {
+      "id": "P084",
+      "label_en": "aiya",
+      "label_si": "අයියා",
+      "label_ta": "அண்ணா",
+      "category": "people",
+      "arasaac_keyword": "brother older",
+      "priority_rank": 84,
+      "grid_page": 1
+    },
+    {
+      "id": "P085",
+      "label_en": "nangi",
+      "label_si": "නංගි",
+      "label_ta": "தங்கை",
+      "category": "people",
+      "arasaac_keyword": "sister younger",
+      "priority_rank": 85,
+      "grid_page": 1
+    },
+    {
+      "id": "P086",
+      "label_en": "malli",
+      "label_si": "මල්ලි",
+      "label_ta": "தம்பி",
+      "category": "people",
+      "arasaac_keyword": "brother younger",
+      "priority_rank": 86,
+      "grid_page": 1
+    },
+    {
+      "id": "P087",
+      "label_en": "grandmother",
+      "label_si": "ආච්චි",
+      "label_ta": "பாட்டி",
+      "category": "people",
+      "arasaac_keyword": "grandmother",
+      "priority_rank": 87,
+      "grid_page": 1
+    },
+    {
+      "id": "P088",
+      "label_en": "grandfather",
+      "label_si": "සීයා",
+      "label_ta": "தாத்தா",
+      "category": "people",
+      "arasaac_keyword": "grandfather",
+      "priority_rank": 88,
+      "grid_page": 1
+    },
+    {
+      "id": "P089",
+      "label_en": "teacher",
+      "label_si": "ටීචර්",
+      "label_ta": "ஆசிரியர்",
+      "category": "people",
+      "arasaac_keyword": "teacher",
+      "priority_rank": 89,
+      "grid_page": 1
+    },
+    {
+      "id": "P090",
+      "label_en": "doctor",
+      "label_si": "දොස්තර",
+      "label_ta": "மருத்துவர்",
+      "category": "people",
+      "arasaac_keyword": "doctor",
+      "priority_rank": 90,
+      "grid_page": 1
+    },
+    {
+      "id": "P091",
+      "label_en": "friend",
+      "label_si": "යාළුවා",
+      "label_ta": "நண்பர்",
+      "category": "people",
+      "arasaac_keyword": "friend",
+      "priority_rank": 91,
+      "grid_page": 1
+    },
+    {
+      "id": "P092",
+      "label_en": "aunty",
+      "label_si": "නැන්දා",
+      "label_ta": "மாமி",
+      "category": "people",
+      "arasaac_keyword": "aunt",
+      "priority_rank": 92,
+      "grid_page": 1
+    },
+    {
+      "id": "P093",
+      "label_en": "uncle",
+      "label_si": "මාමා",
+      "label_ta": "மாமா",
+      "category": "people",
+      "arasaac_keyword": "uncle",
+      "priority_rank": 93,
+      "grid_page": 2
+    },
+    {
+      "id": "P094",
+      "label_en": "baby",
+      "label_si": "බබා",
+      "label_ta": "குழந்தை",
+      "category": "people",
+      "arasaac_keyword": "baby",
+      "priority_rank": 94,
+      "grid_page": 2
+    },
+    {
+      "id": "P095",
+      "label_en": "myself",
+      "label_si": "මම",
+      "label_ta": "நான்",
+      "category": "people",
+      "arasaac_keyword": "me",
+      "priority_rank": 95,
+      "grid_page": 2
+    },
+    {
+      "id": "P096",
+      "label_en": "you",
+      "label_si": "ඔබ",
+      "label_ta": "நீ",
+      "category": "people",
+      "arasaac_keyword": "you",
+      "priority_rank": 96,
+      "grid_page": 2
+    },
+    {
+      "id": "P097",
+      "label_en": "we",
+      "label_si": "අපි",
+      "label_ta": "நாங்கள்",
+      "category": "people",
+      "arasaac_keyword": "we",
+      "priority_rank": 97,
+      "grid_page": 2
+    },
+    {
+      "id": "P098",
+      "label_en": "therapist",
+      "label_si": "චිකිත්සක",
+      "label_ta": "சிகிச்சையாளர்",
+      "category": "people",
+      "arasaac_keyword": "therapist",
+      "priority_rank": 98,
+      "grid_page": 2
+    },
+    {
+      "id": "P099",
+      "label_en": "driver",
+      "label_si": "රියදුරු",
+      "label_ta": "ஓட்டுநர்",
+      "category": "people",
+      "arasaac_keyword": "driver",
+      "priority_rank": 99,
+      "grid_page": 2
+    },
+    {
+      "id": "P100",
+      "label_en": "sibling",
+      "label_si": "සහෝදරයා",
+      "label_ta": "சகோதரர்",
+      "category": "people",
+      "arasaac_keyword": "sibling",
+      "priority_rank": 100,
+      "grid_page": 2
+    },
+    {
+      "id": "P101",
+      "label_en": "cousin",
+      "label_si": "නෑදෑයා",
+      "label_ta": "உறவினர்",
+      "category": "people",
+      "arasaac_keyword": "cousin",
+      "priority_rank": 101,
+      "grid_page": 2
+    },
+    {
+      "id": "P102",
+      "label_en": "neighbor",
+      "label_si": "අසල්වැසි",
+      "label_ta": "அண்டைவீட்டார்",
+      "category": "people",
+      "arasaac_keyword": "neighbor",
+      "priority_rank": 102,
+      "grid_page": 2
+    },
+    {
+      "id": "P103",
+      "label_en": "police",
+      "label_si": "පොලිස්",
+      "label_ta": "போலீஸ்",
+      "category": "people",
+      "arasaac_keyword": "police",
+      "priority_rank": 103,
+      "grid_page": 2
+    },
+    {
+      "id": "P104",
+      "label_en": "nurse",
+      "label_si": "හෙදිය",
+      "label_ta": "செவிலியர்",
+      "category": "people",
+      "arasaac_keyword": "nurse",
+      "priority_rank": 104,
+      "grid_page": 2
+    },
+    {
+      "id": "P105",
+      "label_en": "priest",
+      "label_si": "පූජකයා",
+      "label_ta": "குரு",
+      "category": "people",
+      "arasaac_keyword": "priest",
+      "priority_rank": 105,
+      "grid_page": 3
+    },
+    {
+      "id": "L106",
+      "label_en": "home",
+      "label_si": "ගෙදර",
+      "label_ta": "வீடு",
+      "category": "places_social",
+      "arasaac_keyword": "home",
+      "priority_rank": 106,
+      "grid_page": 1
+    },
+    {
+      "id": "L107",
+      "label_en": "school",
+      "label_si": "පාසල",
+      "label_ta": "பள்ளி",
+      "category": "places_social",
+      "arasaac_keyword": "school",
+      "priority_rank": 107,
+      "grid_page": 1
+    },
+    {
+      "id": "L108",
+      "label_en": "temple",
+      "label_si": "දේවස්ථානය",
+      "label_ta": "கோவில்",
+      "category": "places_social",
+      "arasaac_keyword": "temple",
+      "priority_rank": 108,
+      "grid_page": 1
+    },
+    {
+      "id": "L109",
+      "label_en": "hospital",
+      "label_si": "රෝහල",
+      "label_ta": "மருத்துவமனை",
+      "category": "places_social",
+      "arasaac_keyword": "hospital",
+      "priority_rank": 109,
+      "grid_page": 1
+    },
+    {
+      "id": "L110",
+      "label_en": "shop",
+      "label_si": "අඩෙව්ව",
+      "label_ta": "கடை",
+      "category": "places_social",
+      "arasaac_keyword": "shop",
+      "priority_rank": 110,
+      "grid_page": 1
+    },
+    {
+      "id": "L111",
+      "label_en": "toilet",
+      "label_si": "බාත්‍රූම්",
+      "label_ta": "கழிப்பறை",
+      "category": "places_social",
+      "arasaac_keyword": "toilet",
+      "priority_rank": 111,
+      "grid_page": 1
+    },
+    {
+      "id": "L112",
+      "label_en": "kitchen",
+      "label_si": "කෑම ගෙදර",
+      "label_ta": "சமையலறை",
+      "category": "places_social",
+      "arasaac_keyword": "kitchen",
+      "priority_rank": 112,
+      "grid_page": 1
+    },
+    {
+      "id": "L113",
+      "label_en": "bedroom",
+      "label_si": "නිදන කාමරය",
+      "label_ta": "படுக்கையறை",
+      "category": "places_social",
+      "arasaac_keyword": "bedroom",
+      "priority_rank": 113,
+      "grid_page": 1
+    },
+    {
+      "id": "L114",
+      "label_en": "outside",
+      "label_si": "එළිය",
+      "label_ta": "வெளியே",
+      "category": "places_social",
+      "arasaac_keyword": "outside",
+      "priority_rank": 114,
+      "grid_page": 1
+    },
+    {
+      "id": "L115",
+      "label_en": "bus",
+      "label_si": "බස්",
+      "label_ta": "பேருந்து",
+      "category": "places_social",
+      "arasaac_keyword": "bus",
+      "priority_rank": 115,
+      "grid_page": 1
+    },
+    {
+      "id": "L116",
+      "label_en": "tuk-tuk",
+      "label_si": "ත්‍රිරෝද",
+      "label_ta": "ஆட்டோ",
+      "category": "places_social",
+      "arasaac_keyword": "tuk tuk",
+      "priority_rank": 116,
+      "grid_page": 1
+    },
+    {
+      "id": "L117",
+      "label_en": "train",
+      "label_si": "දුම්රිය",
+      "label_ta": "ரயில்",
+      "category": "places_social",
+      "arasaac_keyword": "train",
+      "priority_rank": 117,
+      "grid_page": 1
+    },
+    {
+      "id": "L118",
+      "label_en": "school van",
+      "label_si": "පාසල් වෑන්",
+      "label_ta": "பள்ளி வேன்",
+      "category": "places_social",
+      "arasaac_keyword": "van",
+      "priority_rank": 118,
+      "grid_page": 2
+    },
+    {
+      "id": "L119",
+      "label_en": "park",
+      "label_si": "පාක්",
+      "label_ta": "பூங்கா",
+      "category": "places_social",
+      "arasaac_keyword": "park",
+      "priority_rank": 119,
+      "grid_page": 2
+    },
+    {
+      "id": "L120",
+      "label_en": "beach",
+      "label_si": "මුහුද",
+      "label_ta": "கடற்கரை",
+      "category": "places_social",
+      "arasaac_keyword": "beach",
+      "priority_rank": 120,
+      "grid_page": 2
+    },
+    {
+      "id": "L121",
+      "label_en": "market",
+      "label_si": "මාර්කට්",
+      "label_ta": "சந்தை",
+      "category": "places_social",
+      "arasaac_keyword": "market",
+      "priority_rank": 121,
+      "grid_page": 2
+    },
+    {
+      "id": "L122",
+      "label_en": "playground",
+      "label_si": "කෙළිම්භුමිය",
+      "label_ta": "விளையாட்டு மைதானம்",
+      "category": "places_social",
+      "arasaac_keyword": "playground",
+      "priority_rank": 122,
+      "grid_page": 2
+    },
+    {
+      "id": "L123",
+      "label_en": "mosque",
+      "label_si": "පල්ලිය",
+      "label_ta": "மசூதி",
+      "category": "places_social",
+      "arasaac_keyword": "mosque",
+      "priority_rank": 123,
+      "grid_page": 2
+    },
+    {
+      "id": "L124",
+      "label_en": "church",
+      "label_si": "ජ ප ල",
+      "label_ta": "தேவாலயம்",
+      "category": "places_social",
+      "arasaac_keyword": "church",
+      "priority_rank": 124,
+      "grid_page": 2
+    },
+    {
+      "id": "L125",
+      "label_en": "here",
+      "label_si": "මෙහේ",
+      "label_ta": "இங்கே",
+      "category": "places_social",
+      "arasaac_keyword": "here",
+      "priority_rank": 125,
+      "grid_page": 2
+    },
+    {
+      "id": "L126",
+      "label_en": "there",
+      "label_si": "එහේ",
+      "label_ta": "அங்கே",
+      "category": "places_social",
+      "arasaac_keyword": "there",
+      "priority_rank": 126,
+      "grid_page": 2
+    },
+    {
+      "id": "L127",
+      "label_en": "inside",
+      "label_si": "ඇතුළට",
+      "label_ta": "உள்ளே",
+      "category": "places_social",
+      "arasaac_keyword": "inside",
+      "priority_rank": 127,
+      "grid_page": 2
+    },
+    {
+      "id": "L128",
+      "label_en": "far",
+      "label_si": "දුර",
+      "label_ta": "தூரம்",
+      "category": "places_social",
+      "arasaac_keyword": "far",
+      "priority_rank": 128,
+      "grid_page": 2
+    },
+    {
+      "id": "L129",
+      "label_en": "clinic",
+      "label_si": "දිනපතා රෝහල",
+      "label_ta": "மருத்துவமனை",
+      "category": "places_social",
+      "arasaac_keyword": "clinic",
+      "priority_rank": 129,
+      "grid_page": 2
+    },
+    {
+      "id": "L130",
+      "label_en": "temple fair",
+      "label_si": "පෙරහැර",
+      "label_ta": "திருவிழா",
+      "category": "places_social",
+      "arasaac_keyword": "festival",
+      "priority_rank": 130,
+      "grid_page": 3
+    },
+    {
+      "id": "E131",
+      "label_en": "happy",
+      "label_si": "සතුටුයි",
+      "label_ta": "மகிழ்ச்சி",
+      "category": "feelings_body",
+      "arasaac_keyword": "happy",
+      "priority_rank": 131,
+      "grid_page": 1
+    },
+    {
+      "id": "E132",
+      "label_en": "sad",
+      "label_si": "දුකයි",
+      "label_ta": "துக்கம்",
+      "category": "feelings_body",
+      "arasaac_keyword": "sad",
+      "priority_rank": 132,
+      "grid_page": 1
+    },
+    {
+      "id": "E133",
+      "label_en": "angry",
+      "label_si": "රිදවිල්ල",
+      "label_ta": "கோபம்",
+      "category": "feelings_body",
+      "arasaac_keyword": "angry",
+      "priority_rank": 133,
+      "grid_page": 1
+    },
+    {
+      "id": "E134",
+      "label_en": "scared",
+      "label_si": "බයයි",
+      "label_ta": "பயம்",
+      "category": "feelings_body",
+      "arasaac_keyword": "scared",
+      "priority_rank": 134,
+      "grid_page": 1
+    },
+    {
+      "id": "E135",
+      "label_en": "tired",
+      "label_si": "දැවටිල්ල",
+      "label_ta": "சோர்வு",
+      "category": "feelings_body",
+      "arasaac_keyword": "tired",
+      "priority_rank": 135,
+      "grid_page": 1
+    },
+    {
+      "id": "E136",
+      "label_en": "sick",
+      "label_si": "අසනීපයි",
+      "label_ta": "உடம்பு சரியில்லை",
+      "category": "feelings_body",
+      "arasaac_keyword": "sick",
+      "priority_rank": 136,
+      "grid_page": 1
+    },
+    {
+      "id": "E137",
+      "label_en": "pain",
+      "label_si": "වේදනාව",
+      "label_ta": "வலி",
+      "category": "feelings_body",
+      "arasaac_keyword": "pain",
+      "priority_rank": 137,
+      "grid_page": 1
+    },
+    {
+      "id": "E138",
+      "label_en": "head",
+      "label_si": "තලය",
+      "label_ta": "தலை",
+      "category": "feelings_body",
+      "arasaac_keyword": "head",
+      "priority_rank": 138,
+      "grid_page": 1
+    },
+    {
+      "id": "E139",
+      "label_en": "tummy",
+      "label_si": "බඩ",
+      "label_ta": "வயிறு",
+      "category": "feelings_body",
+      "arasaac_keyword": "stomach",
+      "priority_rank": 139,
+      "grid_page": 1
+    },
+    {
+      "id": "E140",
+      "label_en": "hand",
+      "label_si": "අත",
+      "label_ta": "கை",
+      "category": "feelings_body",
+      "arasaac_keyword": "hand",
+      "priority_rank": 140,
+      "grid_page": 1
+    },
+    {
+      "id": "E141",
+      "label_en": "foot",
+      "label_si": "පය",
+      "label_ta": "கால்",
+      "category": "feelings_body",
+      "arasaac_keyword": "foot",
+      "priority_rank": 141,
+      "grid_page": 1
+    },
+    {
+      "id": "E142",
+      "label_en": "tooth",
+      "label_si": "දත්",
+      "label_ta": "பல்",
+      "category": "feelings_body",
+      "arasaac_keyword": "tooth",
+      "priority_rank": 142,
+      "grid_page": 1
+    },
+    {
+      "id": "E143",
+      "label_en": "eye",
+      "label_si": "ඇස්",
+      "label_ta": "கண்",
+      "category": "feelings_body",
+      "arasaac_keyword": "eye",
+      "priority_rank": 143,
+      "grid_page": 2
+    },
+    {
+      "id": "E144",
+      "label_en": "ear",
+      "label_si": "කන",
+      "label_ta": "காது",
+      "category": "feelings_body",
+      "arasaac_keyword": "ear",
+      "priority_rank": 144,
+      "grid_page": 2
+    },
+    {
+      "id": "E145",
+      "label_en": "nose",
+      "label_si": "නාසය",
+      "label_ta": "மூக்கு",
+      "category": "feelings_body",
+      "arasaac_keyword": "nose",
+      "priority_rank": 145,
+      "grid_page": 2
+    },
+    {
+      "id": "E146",
+      "label_en": "calm",
+      "label_si": "සන්සුන්",
+      "label_ta": "அமைதி",
+      "category": "feelings_body",
+      "arasaac_keyword": "calm",
+      "priority_rank": 146,
+      "grid_page": 2
+    },
+    {
+      "id": "E147",
+      "label_en": "excited",
+      "label_si": "උත්සාහය",
+      "label_ta": "உற்சாகம்",
+      "category": "feelings_body",
+      "arasaac_keyword": "excited",
+      "priority_rank": 147,
+      "grid_page": 2
+    },
+    {
+      "id": "E148",
+      "label_en": "bored",
+      "label_si": "අමාරුයි",
+      "label_ta": "சலிப்பு",
+      "category": "feelings_body",
+      "arasaac_keyword": "bored",
+      "priority_rank": 148,
+      "grid_page": 2
+    },
+    {
+      "id": "E149",
+      "label_en": "surprised",
+      "label_si": "පුදුමයි",
+      "label_ta": "ஆச்சரியம்",
+      "category": "feelings_body",
+      "arasaac_keyword": "surprised",
+      "priority_rank": 149,
+      "grid_page": 2
+    },
+    {
+      "id": "E150",
+      "label_en": "love",
+      "label_si": "ආදරෙයි",
+      "label_ta": "காதல்",
+      "category": "feelings_body",
+      "arasaac_keyword": "love",
+      "priority_rank": 150,
+      "grid_page": 2
+    },
+    {
+      "id": "E151",
+      "label_en": "hot body",
+      "label_si": "ගෙල දාඩිය",
+      "label_ta": "வியர்வை",
+      "category": "feelings_body",
+      "arasaac_keyword": "hot temperature",
+      "priority_rank": 151,
+      "grid_page": 2
+    },
+    {
+      "id": "E152",
+      "label_en": "cold body",
+      "label_si": "සීතලයි",
+      "label_ta": "குளிர்",
+      "category": "feelings_body",
+      "arasaac_keyword": "cold temperature",
+      "priority_rank": 152,
+      "grid_page": 2
+    },
+    {
+      "id": "E153",
+      "label_en": "itchy",
+      "label_si": "පපුව ඇති",
+      "label_ta": "அரிப்பு",
+      "category": "feelings_body",
+      "arasaac_keyword": "itchy",
+      "priority_rank": 153,
+      "grid_page": 2
+    },
+    {
+      "id": "E154",
+      "label_en": "wet",
+      "label_si": "තෙත",
+      "label_ta": "ஈரம்",
+      "category": "feelings_body",
+      "arasaac_keyword": "wet",
+      "priority_rank": 154,
+      "grid_page": 2
+    },
+    {
+      "id": "E155",
+      "label_en": "dirty",
+      "label_si": "අපිරිසිදු",
+      "label_ta": "அழுக்கு",
+      "category": "feelings_body",
+      "arasaac_keyword": "dirty",
+      "priority_rank": 155,
+      "grid_page": 3
+    },
+    {
+      "id": "E156",
+      "label_en": "clean",
+      "label_si": "පිරිසිදු",
+      "label_ta": "சுத்தமான",
+      "category": "feelings_body",
+      "arasaac_keyword": "clean",
+      "priority_rank": 156,
+      "grid_page": 3
+    },
+    {
+      "id": "E157",
+      "label_en": "toilet need",
+      "label_si": "ටොයිලට් යන්න",
+      "label_ta": "கழிப்பறை போக வேண்டும்",
+      "category": "feelings_body",
+      "arasaac_keyword": "toilet need",
+      "priority_rank": 157,
+      "grid_page": 3
+    },
+    {
+      "id": "E158",
+      "label_en": "tummy ache",
+      "label_si": "බඩ රිදෙනවා",
+      "label_ta": "வயிற்று வலி",
+      "category": "feelings_body",
+      "arasaac_keyword": "stomach pain",
+      "priority_rank": 158,
+      "grid_page": 3
+    },
+    {
+      "id": "E159",
+      "label_en": "headache",
+      "label_si": "තලාව රිදෙනවා",
+      "label_ta": "தலைவலி",
+      "category": "feelings_body",
+      "arasaac_keyword": "headache",
+      "priority_rank": 159,
+      "grid_page": 3
+    },
+    {
+      "id": "E160",
+      "label_en": "fever",
+      "label_si": "උණ",
+      "label_ta": "காய்ச்சல்",
+      "category": "feelings_body",
+      "arasaac_keyword": "fever",
+      "priority_rank": 160,
+      "grid_page": 3
+    },
+    {
+      "id": "D161",
+      "label_en": "big",
+      "label_si": "ලොකු",
+      "label_ta": "பெரிய",
+      "category": "descriptors",
+      "arasaac_keyword": "big",
+      "priority_rank": 161,
+      "grid_page": 1
+    },
+    {
+      "id": "D162",
+      "label_en": "small",
+      "label_si": "කුඩා",
+      "label_ta": "சிறிய",
+      "category": "descriptors",
+      "arasaac_keyword": "small",
+      "priority_rank": 162,
+      "grid_page": 1
+    },
+    {
+      "id": "D163",
+      "label_en": "good",
+      "label_si": "හොඳයි",
+      "label_ta": "நல்லது",
+      "category": "descriptors",
+      "arasaac_keyword": "good",
+      "priority_rank": 163,
+      "grid_page": 1
+    },
+    {
+      "id": "D164",
+      "label_en": "bad",
+      "label_si": "නරකයි",
+      "label_ta": "கெட்டது",
+      "category": "descriptors",
+      "arasaac_keyword": "bad",
+      "priority_rank": 164,
+      "grid_page": 1
+    },
+    {
+      "id": "D165",
+      "label_en": "fast",
+      "label_si": "වේගයෙන්",
+      "label_ta": "வேகமாக",
+      "category": "descriptors",
+      "arasaac_keyword": "fast",
+      "priority_rank": 165,
+      "grid_page": 1
+    },
+    {
+      "id": "D166",
+      "label_en": "slow",
+      "label_si": "මන්දගාමීව",
+      "label_ta": "மெதுவாக",
+      "category": "descriptors",
+      "arasaac_keyword": "slow",
+      "priority_rank": 166,
+      "grid_page": 1
+    },
+    {
+      "id": "D167",
+      "label_en": "loud",
+      "label_si": "හයි සව්",
+      "label_ta": "சத்தமாக",
+      "category": "descriptors",
+      "arasaac_keyword": "loud",
+      "priority_rank": 167,
+      "grid_page": 1
+    },
+    {
+      "id": "D168",
+      "label_en": "quiet",
+      "label_si": "නිහඬ",
+      "label_ta": "அமைதியாக",
+      "category": "descriptors",
+      "arasaac_keyword": "quiet",
+      "priority_rank": 168,
+      "grid_page": 1
+    },
+    {
+      "id": "D169",
+      "label_en": "many",
+      "label_si": "බොහෝ",
+      "label_ta": "நிறைய",
+      "category": "descriptors",
+      "arasaac_keyword": "many",
+      "priority_rank": 169,
+      "grid_page": 1
+    },
+    {
+      "id": "D170",
+      "label_en": "few",
+      "label_si": "ටික",
+      "label_ta": "கொஞ்சம்",
+      "category": "descriptors",
+      "arasaac_keyword": "few",
+      "priority_rank": 170,
+      "grid_page": 1
+    },
+    {
+      "id": "D171",
+      "label_en": "same",
+      "label_si": "එකම",
+      "label_ta": "ஒரே",
+      "category": "descriptors",
+      "arasaac_keyword": "same",
+      "priority_rank": 171,
+      "grid_page": 1
+    },
+    {
+      "id": "D172",
+      "label_en": "different",
+      "label_si": "වෙනස්",
+      "label_ta": "வேறு",
+      "category": "descriptors",
+      "arasaac_keyword": "different",
+      "priority_rank": 172,
+      "grid_page": 1
+    },
+    {
+      "id": "D173",
+      "label_en": "mine",
+      "label_si": "මගේ",
+      "label_ta": "என்னுடையது",
+      "category": "descriptors",
+      "arasaac_keyword": "mine",
+      "priority_rank": 173,
+      "grid_page": 2
+    },
+    {
+      "id": "D174",
+      "label_en": "yours",
+      "label_si": "ඔබේ",
+      "label_ta": "உங்களுடையது",
+      "category": "descriptors",
+      "arasaac_keyword": "yours",
+      "priority_rank": 174,
+      "grid_page": 2
+    },
+    {
+      "id": "D175",
+      "label_en": "this",
+      "label_si": "මේ",
+      "label_ta": "இது",
+      "category": "descriptors",
+      "arasaac_keyword": "this",
+      "priority_rank": 175,
+      "grid_page": 2
+    },
+    {
+      "id": "D176",
+      "label_en": "that",
+      "label_si": "ඒ",
+      "label_ta": "அது",
+      "category": "descriptors",
+      "arasaac_keyword": "that",
+      "priority_rank": 176,
+      "grid_page": 2
+    },
+    {
+      "id": "D177",
+      "label_en": "now",
+      "label_si": "දැන්",
+      "label_ta": "இப்போது",
+      "category": "descriptors",
+      "arasaac_keyword": "now",
+      "priority_rank": 177,
+      "grid_page": 2
+    },
+    {
+      "id": "D178",
+      "label_en": "later",
+      "label_si": "පස්සේ",
+      "label_ta": "பிறகு",
+      "category": "descriptors",
+      "arasaac_keyword": "later",
+      "priority_rank": 178,
+      "grid_page": 2
+    },
+    {
+      "id": "D179",
+      "label_en": "all done",
+      "label_si": "හැම දේම ඉවරයි",
+      "label_ta": "எல்லாம் முடிந்தது",
+      "category": "descriptors",
+      "arasaac_keyword": "all done",
+      "priority_rank": 179,
+      "grid_page": 2
+    },
+    {
+      "id": "D180",
+      "label_en": "not",
+      "label_si": "නෑ",
+      "label_ta": "இல்லை",
+      "category": "descriptors",
+      "arasaac_keyword": "no",
+      "priority_rank": 180,
+      "grid_page": 2
+    },
+    {
+      "id": "M181",
+      "label_en": "help me",
+      "label_si": "උදව්වක්",
+      "label_ta": "உதவி வேண்டும்",
+      "category": "emergency",
+      "arasaac_keyword": "help me",
+      "priority_rank": 181,
+      "grid_page": 1
+    },
+    {
+      "id": "M182",
+      "label_en": "danger",
+      "label_si": "අන්තරාය",
+      "label_ta": "அபாயம்",
+      "category": "emergency",
+      "arasaac_keyword": "danger",
+      "priority_rank": 182,
+      "grid_page": 1
+    },
+    {
+      "id": "M183",
+      "label_en": "ambulance",
+      "label_si": "රෝහල් වාහනය",
+      "label_ta": "ஆம்புலன்ஸ்",
+      "category": "emergency",
+      "arasaac_keyword": "ambulance",
+      "priority_rank": 183,
+      "grid_page": 1
+    },
+    {
+      "id": "M184",
+      "label_en": "hospital now",
+      "label_si": "රෝහලට යන්න",
+      "label_ta": "உடனே மருத்துவமனை",
+      "category": "emergency",
+      "arasaac_keyword": "hospital",
+      "priority_rank": 184,
+      "grid_page": 1
+    },
+    {
+      "id": "M185",
+      "label_en": "police",
+      "label_si": "පොලිසිය",
+      "label_ta": "போலீஸ்",
+      "category": "emergency",
+      "arasaac_keyword": "police",
+      "priority_rank": 185,
+      "grid_page": 1
+    },
+    {
+      "id": "M186",
+      "label_en": "fire",
+      "label_si": "ගින්දර",
+      "label_ta": "தீ",
+      "category": "emergency",
+      "arasaac_keyword": "fire",
+      "priority_rank": 186,
+      "grid_page": 1
+    },
+    {
+      "id": "M187",
+      "label_en": "lost",
+      "label_si": "අතරමං",
+      "label_ta": "இழந்தேன்",
+      "category": "emergency",
+      "arasaac_keyword": "lost",
+      "priority_rank": 187,
+      "grid_page": 1
+    },
+    {
+      "id": "M188",
+      "label_en": "stranger danger",
+      "label_si": "නොදන්නා අය",
+      "label_ta": "தெரியாதவர்கள்",
+      "category": "emergency",
+      "arasaac_keyword": "stranger",
+      "priority_rank": 188,
+      "grid_page": 1
+    },
+    {
+      "id": "M189",
+      "label_en": "come here",
+      "label_si": "මෙහේ එන්න",
+      "label_ta": "இங்கே வா",
+      "category": "emergency",
+      "arasaac_keyword": "come here",
+      "priority_rank": 189,
+      "grid_page": 1
+    },
+    {
+      "id": "M190",
+      "label_en": "go away",
+      "label_si": "යන්න",
+      "label_ta": "போ",
+      "category": "emergency",
+      "arasaac_keyword": "go away",
+      "priority_rank": 190,
+      "grid_page": 1
+    },
+    {
+      "id": "M191",
+      "label_en": "dont touch",
+      "label_si": "තොටාගන්න එපා",
+      "label_ta": "தொடாதே",
+      "category": "emergency",
+      "arasaac_keyword": "do not touch",
+      "priority_rank": 191,
+      "grid_page": 1
+    },
+    {
+      "id": "M192",
+      "label_en": "allergy",
+      "label_si": "ඇලර්ජි",
+      "label_ta": "அலர்ஜி",
+      "category": "emergency",
+      "arasaac_keyword": "allergy",
+      "priority_rank": 192,
+      "grid_page": 1
+    },
+    {
+      "id": "M193",
+      "label_en": "medicine",
+      "label_si": "බෙහෙත්",
+      "label_ta": "மருந்து",
+      "category": "emergency",
+      "arasaac_keyword": "medicine",
+      "priority_rank": 193,
+      "grid_page": 2
+    },
+    {
+      "id": "M194",
+      "label_en": "bandage",
+      "label_si": "පටලය",
+      "label_ta": "கட்டு",
+      "category": "emergency",
+      "arasaac_keyword": "bandage",
+      "priority_rank": 194,
+      "grid_page": 2
+    },
+    {
+      "id": "M195",
+      "label_en": "call amma",
+      "label_si": "අම්මාට කෝල්",
+      "label_ta": "அம்மாவை அழை",
+      "category": "emergency",
+      "arasaac_keyword": "call mother",
+      "priority_rank": 195,
+      "grid_page": 2
+    },
+    {
+      "id": "M196",
+      "label_en": "call appa",
+      "label_si": "අප්පච්චිට කෝල්",
+      "label_ta": "அப்பாவை அழை",
+      "category": "emergency",
+      "arasaac_keyword": "call father",
+      "priority_rank": 196,
+      "grid_page": 2
+    },
+    {
+      "id": "M197",
+      "label_en": "stuck",
+      "label_si": "හිරවුණා",
+      "label_ta": "சிக்கிவிட்டது",
+      "category": "emergency",
+      "arasaac_keyword": "stuck",
+      "priority_rank": 197,
+      "grid_page": 2
+    },
+    {
+      "id": "M198",
+      "label_en": "bleeding",
+      "label_si": "ලේ යනවා",
+      "label_ta": "இரத்தம் வருகிறது",
+      "category": "emergency",
+      "arasaac_keyword": "bleeding",
+      "priority_rank": 198,
+      "grid_page": 2
+    },
+    {
+      "id": "M199",
+      "label_en": "cant breathe",
+      "label_si": "හුස්ම ගන්න බෑ",
+      "label_ta": "மூச்சு வரவில்லை",
+      "category": "emergency",
+      "arasaac_keyword": "cannot breathe",
+      "priority_rank": 199,
+      "grid_page": 2
+    },
+    {
+      "id": "M200",
+      "label_en": "SOS",
+      "label_si": "දැනුම් දෙන්න",
+      "label_ta": "அவசர உதவி",
+      "category": "emergency",
+      "arasaac_keyword": "SOS",
+      "priority_rank": 200,
+      "grid_page": 2
+    }
+  ]
+}

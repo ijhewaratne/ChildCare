@@ -1,0 +1,124 @@
+name: sahaya_voice
+description: >
+  Sahaya Voice — Offline-first AAC app for non-verbal autistic children in Sri Lanka.
+  200 trilingual symbols (Sinhala/Tamil/English), motor-planning grid, parent-recorded
+  voice audio, First-Then visual schedule, Meltdown Helper, Crisis Card, and offline
+  Bluetooth/Wi-Fi Direct sharing. Built with Flutter, runs on 2GB RAM devices.
+
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # State management (PRD constraint: Provider only. No BloC, no Riverpod.)
+  provider: ^6.1.2
+
+  # Database (PRD constraint: sqflite, single source of truth, init <2s)
+  sqflite: ^2.3.2
+  path: ^1.9.0
+
+  # Audio (AAC codec, mono, 22kHz, <300ms latency)
+  flutter_sound: ^9.4.6
+  audioplayers: ^6.0.0
+
+  # File system
+  path_provider: ^2.1.3
+
+  # Sharing (Wi-Fi Direct + Bluetooth P2P)
+  flutter_p2p_connection: ^2.0.1
+
+  # Video player (bundled training videos)
+  video_player: ^2.8.6
+
+  # Image loading (ARASAAC symbols from assets)
+  flutter_svg: ^2.0.10
+
+  # Permissions
+  permission_handler: ^11.3.1
+
+  # QR code for sharing credentials
+  qr_flutter: ^4.1.0
+  qr_code_scanner: ^1.0.1
+
+  # SMS for SOS (emergency)
+  flutter_sms: ^2.3.3
+
+  # URL launcher (emergency phone calls)
+  url_launcher: ^6.2.6
+
+  # Local notifications (celebration milestone)
+  flutter_local_notifications: ^17.1.2
+
+  # JSON serialization
+  json_annotation: ^4.9.0
+
+  # Archive (ZIP packaging for sharing)
+  archive: ^3.6.1
+
+  # Crypto (CRC32 checksums for transfer integrity)
+  crypto: ^3.0.3
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  flutter_lints: ^4.0.0
+
+  build_runner: ^2.4.11
+  json_serializable: ^6.8.0
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    # Symbol corpus (initial DB population)
+    - assets/symbol_corpus.json
+
+    # Caption grammar rules
+    - assets/caption_rules.json
+
+    # 200 ARASAAC pictograms (~6MB total)
+    - assets/symbols/
+
+    # Silent audio placeholders (until parent records)
+    - assets/audio/
+
+    # 3 parent training videos (~50MB total)
+    - assets/videos/getting_started.mp4
+    - assets/videos/recording_voice.mp4
+    - assets/videos/first_then.mp4
+
+    # SRT subtitle files
+    - assets/videos/getting_started_en.srt
+    - assets/videos/getting_started_si.srt
+    - assets/videos/getting_started_ta.srt
+    - assets/videos/recording_voice_en.srt
+    - assets/videos/recording_voice_si.srt
+    - assets/videos/recording_voice_ta.srt
+    - assets/videos/first_then_en.srt
+    - assets/videos/first_then_si.srt
+    - assets/videos/first_then_ta.srt
+
+  fonts:
+    # NotoSans for Sinhala, Tamil, and Latin scripts
+    - family: NotoSans
+      fonts:
+        - asset: assets/fonts/NotoSans-Regular.ttf
+        - asset: assets/fonts/NotoSans-Bold.ttf
+          weight: 700
+    - family: NotoSansSinhala
+      fonts:
+        - asset: assets/fonts/NotoSansSinhala-Regular.ttf
+        - asset: assets/fonts/NotoSansSinhala-Bold.ttf
+          weight: 700
+    - family: NotoSansTamil
+      fonts:
+        - asset: assets/fonts/NotoSansTamil-Regular.ttf
+        - asset: assets/fonts/NotoSansTamil-Bold.ttf
+          weight: 700
